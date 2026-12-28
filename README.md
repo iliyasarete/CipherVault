@@ -1,5 +1,10 @@
 # 🔐 CipherVault — AES-256 Encryption Lab
 
+<div align="center">
+<img src="assets/demo.svg" alt="CipherVault — animated demo" width="100%"/>
+</div>
+
+
 > Bank-grade encryption that runs 100% in your browser. Encrypt a file, share the `.vault` anywhere — only your password opens it.
 
 **▶ Live demo:** https://iliyasarete.github.io/CipherVault/ (enable Pages on this repo, or open `index.html`)
